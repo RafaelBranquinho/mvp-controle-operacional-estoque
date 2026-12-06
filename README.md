@@ -13,3 +13,8 @@ MVP desenvolvido para mitigar o controle manual de estoque em pequenos empreendi
 - **RF02:** Registro de entradas e saídas de mercadorias com atualização de saldo
 - **RF03:** Consulta de itens e saldos atualizados
 - **RF04 (Desejável):** Relatórios resumidos do histórico de movimentações por período
+
+## Como Executar Localmente
+1. Instale as dependencias: pip install -r requirements.txt
+2. Inicie a aplicacao: uvicorn app.main:app --reload
+3. Rode os testes: pytest
