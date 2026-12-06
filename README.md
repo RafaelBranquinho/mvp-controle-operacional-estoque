@@ -18,3 +18,7 @@ MVP desenvolvido para mitigar o controle manual de estoque em pequenos empreendi
 1. Instale as dependencias: pip install -r requirements.txt
 2. Inicie a aplicacao: uvicorn app.main:app --reload
 3. Rode os testes: pytest
+
+## Revisao Tecnica do MVP
+- Separacao entre camadas de API (FastAPI), servicos de regra de negocio e persistencia (SQLAlchemy/SQLite).
+- Validacao estrita de dados de entrada com Pydantic e tratamento de erros HTTP.
